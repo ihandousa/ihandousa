@@ -145,7 +145,7 @@ A kubeadm Kubernetes cluster on local VMs, run entirely through GitLab CI and Ar
   </tr>
 </table>
 
-**In progress:** Certified Kubernetes Administrator (CKA).
+**In progress:** Red Hat Certified OpenShift Administrator (EX280).
 
 **Also:** DevSecOps Diploma, IT Gate Academy · Registered Engineer, Saudi Council of Engineers
 
