@@ -2,7 +2,7 @@
 
 <h1 align="center">Islam Handousa</h1>
 
-<p align="center"><b>DevSecOps Engineer</b> · Riyadh, Saudi Arabia<br>
+<p align="center"><b>DevSecOps Engineer</b> · Microsoft Certified: DevOps Engineer Expert · Riyadh, Saudi Arabia<br>
 <i>I build delivery pipelines where security is a gate, not an afterthought.</i></p>
 
 <p align="center">
@@ -107,28 +107,35 @@ A kubeadm Kubernetes cluster on local VMs, run entirely through GitLab CI and Ar
 
 <table>
   <tr>
-    <td align="center" width="200">
+    <td align="center" width="165">
+      <a href="https://learn.microsoft.com/api/credentials/share/en-us/IslamHandousa/69FEB1FA65238E58?sharingId=E3436C612FCBE8C6" title="Microsoft Certified: DevOps Engineer Expert">
+        <img src="https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-expert-badge.svg" height="110" alt="AZ-400 DevOps Engineer Expert"><br>
+        <b>AZ-400</b><br>
+        <sub>DevOps Engineer Expert</sub>
+      </a>
+    </td>
+    <td align="center" width="165">
       <a href="https://learn.microsoft.com/api/credentials/share/en-us/IslamHandousa/5771314EE934CDDD?sharingId=E3436C612FCBE8C6" title="Microsoft Certified: Azure Administrator Associate">
         <img src="https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg" height="110" alt="AZ-104 Azure Administrator Associate"><br>
         <b>AZ-104</b><br>
         <sub>Azure Administrator Associate</sub>
       </a>
     </td>
-    <td align="center" width="200">
+    <td align="center" width="165">
       <a href="https://www.credly.com/badges/a2c8e15d-fd36-405e-9549-5db7dcf8e388" title="GitLab Solutions Architect Core Verified Associate">
         <img src="https://images.credly.com/images/5b846e16-a9ba-4bc6-b9c0-86beeee8d2ce/image.png" height="110" alt="GitLab Solutions Architect"><br>
         <b>GitLab Solutions Architect</b><br>
         <sub>Core Verified Associate</sub>
       </a>
     </td>
-    <td align="center" width="200">
+    <td align="center" width="165">
       <a href="https://www.credly.com/badges/ba935f70-4ca1-4119-a930-18e339f533cd" title="AWS Partner: DevOps Essentials">
         <img src="https://images.credly.com/images/c5a5506c-0b33-4fcc-9d6e-c81eac6a2a6a/blob" height="110" alt="AWS Partner: DevOps Essentials"><br>
         <b>AWS Partner</b><br>
         <sub>DevOps Essentials</sub>
       </a>
     </td>
-    <td align="center" width="200">
+    <td align="center" width="165">
       <a href="https://www.credly.com/badges/4f350826-61d0-4e65-b04b-e2e3250d4958" title="AWS Partner: Technical Accredited">
         <img src="https://images.credly.com/images/8f006312-3154-45bf-a845-4a043641e83c/blob" height="110" alt="AWS Partner: Technical Accredited"><br>
         <b>AWS Partner</b><br>
@@ -138,7 +145,7 @@ A kubeadm Kubernetes cluster on local VMs, run entirely through GitLab CI and Ar
   </tr>
 </table>
 
-**In progress:** Microsoft Certified: DevOps Engineer Expert (AZ-400), then Certified Kubernetes Administrator (CKA).
+**In progress:** Certified Kubernetes Administrator (CKA).
 
 **Also:** DevSecOps Diploma, IT Gate Academy · Registered Engineer, Saudi Council of Engineers
 
