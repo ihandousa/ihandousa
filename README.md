@@ -9,7 +9,7 @@
   <a href="https://www.linkedin.com/in/ihandousa/"><img src="https://img.shields.io/badge/LinkedIn-ihandousa-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
   <a href="mailto:ihandousa@outlook.com"><img src="https://img.shields.io/badge/Email-ihandousa%40outlook.com-5EC8F2?style=for-the-badge" alt="Email"></a>
   <a href="https://gitlab.com/ihandousa"><img src="https://img.shields.io/badge/GitLab-ihandousa-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab"></a>
-  <a href="https://www.credly.com/users/islam-handousa"><img src="https://img.shields.io/badge/Credly-Verified_badges-FF6B00?style=for-the-badge" alt="Credly"></a>
+  <a href="https://www.credly.com/users/ihandousa"><img src="https://img.shields.io/badge/Credly-Verified_badges-FF6B00?style=for-the-badge" alt="Credly"></a>
 </p>
 
 ---
@@ -155,4 +155,4 @@ A kubeadm Kubernetes cluster on local VMs, run entirely through GitLab CI and Ar
 
 - Email · [ihandousa@outlook.com](mailto:ihandousa@outlook.com)
 - LinkedIn · [linkedin.com/in/ihandousa](https://www.linkedin.com/in/ihandousa/)
-- Credly · [credly.com/users/islam-handousa](https://www.credly.com/users/islam-handousa)
+- Credly · [credly.com/users/ihandousa](https://www.credly.com/users/ihandousa)
