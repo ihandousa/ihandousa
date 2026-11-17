@@ -16,7 +16,7 @@
 
 DevSecOps Engineer with **9+ years in software engineering** and **3+ years securing CI/CD pipelines and Kubernetes platforms for Saudi government entities**.
 
-- **Kafaat Digital Transformation (KDX)** · DevSecOps Engineer on the General Authority of Civil Aviation (GACA) account, where nothing reaches production except through protected merge requests, pipeline security gates and approved change requests.
+- **Kafaat Digital Transformation (KDX)** · DevSecOps Engineer. Until the contract closed in October 2026, I ran Azure DevOps delivery for the General Authority of Civil Aviation (GACA): Azure Repos with branch policies, Azure Pipelines and release approvals, so nothing reached production without a reviewed pull request, pipeline security gates and an approved release. That delivery process achieved CMMI certification.
 - **Axelerated Solutions** · NGINX Engineer (contract) for a Saudi government entity: NGINX Ingress Controller and NGINX Instance Manager across 6 Kubernetes clusters.
 
 A developer background in .NET Core and Next.js means vulnerabilities get fixed in code, not just reported.
@@ -36,14 +36,14 @@ A kubeadm Kubernetes cluster on local VMs, run entirely through GitLab CI and Ar
 - **Shift-left security** · SAST, DAST, SCA and container image scanning as mandatory gates in GitLab CI/CD and Azure DevOps.
 - **Reusable, restricted pipeline templates** · teams consume shared pipelines without seeing or altering the security logic.
 - **NGINX and Kubernetes hardening** · against real audit findings: TLS, security headers, least-privilege RBAC, policy as code, runtime security.
-- **GitOps change control** · every production change, from application fixes to NGINX routes, ships as a reviewed merge request deployed by pipeline.
+- **GitOps change control** · every production change, from application fixes to NGINX routes, ships as a reviewed pull request deployed by pipeline.
 
 ## Impact
 
 | Result | How |
 | --- | --- |
-| **95% less production downtime** at GACA | Every change moved to reviewed merge requests and pipeline-driven, zero-downtime deployments |
-| **~15 minutes** to onboard a new application's pipeline | Restricted, reusable pipeline templates with security gates built in |
+| **95% less production downtime** at GACA | Every change moved to reviewed pull requests in Azure Repos and pipeline-driven, zero-downtime deployments |
+| **~15 minutes** to onboard a new application's pipeline | Restricted, reusable Azure Pipelines templates with security gates built in |
 | **6 of 6 audit findings closed**, zero downtime | NGINX hardening across 6 clusters: outdated version, clear-text HTTP, TLS 1.0/1.1, weak CSP, missing HSTS, version disclosure |
 
 ## Tech stack
@@ -94,8 +94,8 @@ A kubeadm Kubernetes cluster on local VMs, run entirely through GitLab CI and Ar
 
 - **NGINX Ingress hardening for a Saudi government entity** · Axelerated Solutions, 2026<br>
   NGINX Ingress Controller and NGINX Instance Manager across 6 Kubernetes clusters. Fixed vulnerable ConfigMap configuration, closed all six audit findings, upgraded to NGINX Plus R37 LTS with zero downtime, migrated the controller to a DaemonSet and fixed a hostPort rollout deadlock. Everything shipped through GitLab merge requests and Azure DevOps pipelines.
-- **GACA delivery platform** · KDX, 2025 to present<br>
-  CI/CD for 9 applications with GitLab as the single source of truth, restricted pipeline templates, an NGINX reverse proxy that serves 5 apps under gaca.gov.sa subpaths, and SAML2 single sign-on via ADFS.
+- **GACA delivery platform** · KDX, 2025 to 2026<br>
+  CI/CD for 9 applications on Azure DevOps (Repos with branch policies, Pipelines and release approvals), restricted pipeline templates, an NGINX reverse proxy that serves 5 apps under gaca.gov.sa subpaths, and SAML2 single sign-on via ADFS. The delivery process achieved CMMI certification.
 - **DevSecOps reference platform** · personal lab, 2026<br>
   A 16-VM production-style design: F5 BIG-IP at the edge, NGINX App Protect WAF in the DMZ, Palo Alto internal firewall, GitLab Ultimate CI/CD with Harbor, Argo CD and signed-image enforcement through Kyverno, HashiCorp Vault, Microsoft Entra ID SSO, and a 3-node kubeadm cluster with Falco, Prometheus, Grafana, Loki and Velero.
 - **SNAP, Saudi National Air Navigation Plan** · GACA Vision 2030, 2023 to 2025<br>
