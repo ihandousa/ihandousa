@@ -1,9 +1,9 @@
-<p align="center"><img src="assets/banner.webp" width="100%" alt="DevSecOps Engineer: secure, automated delivery pipelines for Saudi government platforms"></p>
+<p align="center"><img src="assets/banner.webp" width="100%" alt="DevSecOps Engineer: secure, automated delivery pipelines"></p>
 
 <h1 align="center">Islam Handousa</h1>
 
-<p align="center"><b>DevSecOps Engineer</b> · Microsoft Certified: DevOps Engineer Expert · Riyadh, Saudi Arabia<br>
-<i>I build delivery pipelines where security is a gate, not an afterthought.</i></p>
+<p align="center"><b>DevSecOps / Platform Engineer</b> · Microsoft Certified: DevOps Engineer Expert · Riyadh, Saudi Arabia · Open to relocation<br>
+<i>I build CI/CD pipelines and Kubernetes platforms with the security checks built in.</i></p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ihandousa/"><img src="https://img.shields.io/badge/LinkedIn-ihandousa-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
@@ -14,12 +14,10 @@
 
 ---
 
-DevSecOps Engineer with **9+ years in software engineering** and **3+ years securing CI/CD pipelines and Kubernetes platforms for Saudi government entities**.
+DevSecOps and platform engineer with over nine years in software development and three years running CI/CD pipelines and Kubernetes platforms in government environments. I started out as a .NET and Next.js developer, which helps when a scan finding has to be fixed in the application itself.
 
-- **Kafaat Digital Transformation (KDX)** · DevSecOps Engineer. Until the contract closed in October 2026, I ran Azure DevOps delivery for the General Authority of Civil Aviation (GACA): Azure Repos with branch policies, Azure Pipelines and release approvals, so nothing reached production without a reviewed pull request, pipeline security gates and an approved release. That delivery process achieved CMMI certification.
-- **Axelerated Solutions** · NGINX Engineer (contract) for a Saudi government entity: NGINX Ingress Controller and NGINX Instance Manager across 6 Kubernetes clusters.
-
-A developer background in .NET Core and Next.js means vulnerabilities get fixed in code, not just reported.
+- **Kafaat Digital Transformation (KDX)**, DevSecOps Engineer, 2025 to present. From July 2025 to October 2026 I ran Azure DevOps delivery for the General Authority of Civil Aviation (GACA): branch policies, YAML pipelines with security scanning, and release approvals before anything reached production. That delivery process achieved CMMI certification. Since November 2026 I have been working on KDX's private-sector client projects.
+- **NGINX Engineer (contract)**, 2026. F5 NGINX implementation for a government entity: NGINX Ingress Controller and NGINX Instance Manager across 6 Kubernetes clusters.
 
 ## My lab on GitLab: [k8s-local-lab](https://gitlab.com/k8s-local-lab)
 
@@ -33,18 +31,10 @@ A kubeadm Kubernetes cluster on local VMs, run entirely through GitLab CI and Ar
 
 ## What I do
 
-- **Shift-left security** · SAST, DAST, SCA and container image scanning as mandatory gates in GitLab CI/CD and Azure DevOps.
-- **Reusable, restricted pipeline templates** · teams consume shared pipelines without seeing or altering the security logic.
-- **NGINX and Kubernetes hardening** · against real audit findings: TLS, security headers, least-privilege RBAC, policy as code, runtime security.
-- **GitOps change control** · every production change, from application fixes to NGINX routes, ships as a reviewed pull request deployed by pipeline.
-
-## Impact
-
-| Result | How |
-| --- | --- |
-| **95% less production downtime** at GACA | Every change moved to reviewed pull requests in Azure Repos and pipeline-driven, zero-downtime deployments |
-| **~15 minutes** to onboard a new application's pipeline | Restricted, reusable Azure Pipelines templates with security gates built in |
-| **6 of 6 audit findings closed**, zero downtime | NGINX hardening across 6 clusters: outdated version, clear-text HTTP, TLS 1.0/1.1, weak CSP, missing HSTS, version disclosure |
+- SAST, DAST, SCA and image scanning as blocking steps in Azure DevOps and GitLab CI/CD pipelines.
+- Shared pipeline templates where application teams can't skip or edit the security stages.
+- NGINX and Kubernetes hardening: TLS, security headers, RBAC, policy as code with Kyverno, runtime detection with Falco.
+- Production changes, including NGINX routing, shipped through reviewed pull requests and automated deployment.
 
 ## Tech stack
 
@@ -67,16 +57,13 @@ A kubeadm Kubernetes cluster on local VMs, run entirely through GitLab CI and Ar
 **Containers & traffic**<br>
 <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes">
 <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
-<img src="https://img.shields.io/badge/OpenShift-EE0000?style=flat-square&logo=redhatopenshift&logoColor=white" alt="OpenShift">
 <img src="https://img.shields.io/badge/NGINX_Plus-009639?style=flat-square&logo=nginx&logoColor=white" alt="NGINX Plus">
 <img src="https://img.shields.io/badge/NGINX_Ingress_Controller-009639?style=flat-square&logo=nginx&logoColor=white" alt="NGINX Ingress Controller">
 <img src="https://img.shields.io/badge/NGINX_Instance_Manager-009639?style=flat-square&logo=nginx&logoColor=white" alt="NGINX Instance Manager">
 
-**Cloud, IaC & observability**<br>
+**Cloud & observability**<br>
 <img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square" alt="Microsoft Azure">
 <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud">
-<img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white" alt="Terraform">
-<img src="https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white" alt="Ansible">
 <img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white" alt="Prometheus">
 <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" alt="Grafana">
 
@@ -90,18 +77,20 @@ A kubeadm Kubernetes cluster on local VMs, run entirely through GitLab CI and Ar
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
 <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square" alt="SQL Server">
 
+**Lab use**<br>
+<img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white" alt="Terraform">
+<img src="https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white" alt="Ansible">
+
 ## Selected work
 
-- **NGINX Ingress hardening for a Saudi government entity** · Axelerated Solutions, 2026<br>
-  NGINX Ingress Controller and NGINX Instance Manager across 6 Kubernetes clusters. Fixed vulnerable ConfigMap configuration, closed all six audit findings, upgraded to NGINX Plus R37 LTS with zero downtime, migrated the controller to a DaemonSet and fixed a hostPort rollout deadlock. Everything shipped through GitLab merge requests and Azure DevOps pipelines.
-- **GACA delivery platform** · KDX, 2025 to 2026<br>
-  CI/CD for 9 applications on Azure DevOps (Repos with branch policies, Pipelines and release approvals), restricted pipeline templates, an NGINX reverse proxy that serves 5 apps under gaca.gov.sa subpaths, and SAML2 single sign-on via ADFS. The delivery process achieved CMMI certification.
-- **DevSecOps reference platform** · personal lab, 2026<br>
-  A 16-VM production-style design: F5 BIG-IP at the edge, NGINX App Protect WAF in the DMZ, Palo Alto internal firewall, GitLab Ultimate CI/CD with Harbor, Argo CD and signed-image enforcement through Kyverno, HashiCorp Vault, Microsoft Entra ID SSO, and a 3-node kubeadm cluster with Falco, Prometheus, Grafana, Loki and Velero.
-- **SNAP, Saudi National Air Navigation Plan** · GACA Vision 2030, 2023 to 2025<br>
-  Full-stack and DevOps on GACA's airspace-modernization portal: .NET Core and Next.js on Azure, SQL Server, NGINX load balancing.
-- **Yalla Shipping** · freelance, 2023<br>
-  Self-hosted GitLab and a private Docker registry, CI/CD with SonarQube quality gates, Kubernetes behind NGINX, Grafana monitoring.
+- **NGINX hardening for a government entity** (contract, 2026)<br>
+  NGINX Ingress Controller and NGINX Instance Manager across 6 Kubernetes clusters. Fixed the findings from a security audit (outdated versions, plain HTTP, TLS 1.0 and 1.1, a weak CSP, missing HSTS, version disclosure), upgraded to NGINX Plus R37 LTS without downtime, and moved the controller to a DaemonSet after fixing a rollout that stalled on hostPort conflicts.
+- **GACA delivery platform** (KDX, 2025 to 2026)<br>
+  CI/CD for 9 applications on Azure DevOps with branch policies, shared pipeline templates and release approvals; an NGINX reverse proxy that serves 5 apps from the main gaca.gov.sa domain; SAML2 single sign-on through ADFS. The delivery process achieved CMMI certification.
+- **SNAP, GACA's national air navigation planning portal** (Jeraisy Group, 2023 to 2025)<br>
+  DevOps and full-stack development: .NET Core and Next.js on Azure, SQL Server, NGINX load balancing.
+- **Yalla Shipping** (freelance, 2023)<br>
+  Self-hosted GitLab and a private container registry, CI/CD with SonarQube quality gates, Kubernetes behind NGINX, Grafana monitoring.
 
 ## Certifications
 
@@ -128,26 +117,12 @@ A kubeadm Kubernetes cluster on local VMs, run entirely through GitLab CI and Ar
         <sub>Core Verified Associate</sub>
       </a>
     </td>
-    <td align="center" width="165">
-      <a href="https://www.credly.com/badges/ba935f70-4ca1-4119-a930-18e339f533cd" title="AWS Partner: DevOps Essentials">
-        <img src="https://images.credly.com/images/c5a5506c-0b33-4fcc-9d6e-c81eac6a2a6a/blob" height="110" alt="AWS Partner: DevOps Essentials"><br>
-        <b>AWS Partner</b><br>
-        <sub>DevOps Essentials</sub>
-      </a>
-    </td>
-    <td align="center" width="165">
-      <a href="https://www.credly.com/badges/4f350826-61d0-4e65-b04b-e2e3250d4958" title="AWS Partner: Technical Accredited">
-        <img src="https://images.credly.com/images/8f006312-3154-45bf-a845-4a043641e83c/blob" height="110" alt="AWS Partner: Technical Accredited"><br>
-        <b>AWS Partner</b><br>
-        <sub>Technical Accredited</sub>
-      </a>
-    </td>
-  </tr>
+    </tr>
 </table>
 
 **In progress:** Red Hat Certified OpenShift Administrator (EX280).
 
-**Also:** DevSecOps Diploma, IT Gate Academy · Registered Engineer, Saudi Council of Engineers
+**Also:** DevSecOps Diploma, IT Gate Academy (2025) · Registered Engineer, Saudi Council of Engineers
 
 **Education:** Bachelor's degree in Computer Science, Misr Higher Institute for Commerce and Computers (MET), Mansoura, Egypt, 2017
 
