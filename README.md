@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.webp" width="100%" alt="DevSecOps Engineer: secure, automated delivery pipelines"></p>
+<p align="center"><img src="assets/Banner_v2.webp" width="100%" alt="DevSecOps Engineer: secure, automated delivery pipelines"></p>
 
 <h1 align="center">Islam Handousa</h1>
 
